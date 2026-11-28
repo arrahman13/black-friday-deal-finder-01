@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday Deal Finder 2026</title>
+<meta name="description" content="52 real Black Friday and Cyber Monday deals, each checked on 28 November 2026 with its store, sale price, usual price and an honest verdict.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="brand"><span class="brand-mark" aria-hidden="true">DH</span> DealHound</p>
+    <h1>Black Friday Deal Finder 2026</h1>
+    <p class="tagline">52 real deals, checked deal by deal on 28 November 2026. Every price shows its store, its usual price and an honest verdict — no invented prices, no inflated "was" prices.</p>
+    <p class="stats"><strong>52 deals</strong> · <strong>10 categories</strong> · <strong>9 stores</strong> · Biggest cut <strong>68% off</strong> · Prices checked <strong>28 Nov 2026</strong></p>
+  </div>
+</header>
+
+<section class="controls" aria-label="Search and filter deals">
+  <div class="controls-inner">
+    <label class="search-label" for="search">Search deals
+      <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “LEGO”… " autocomplete="off">
+    </label>
+    <div class="chip-row" id="chips" aria-label="Category"></div>
+    <div class="select-row">
+      <label for="store">Store
+        <select id="store"></select>
+      </label>
+      <label for="min-discount">Min. discount
+        <select id="min-discount">
+          <option value="0" selected>Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+          <option value="60">60% off or more</option>
+        </select>
+      </label>
+      <label for="sort">Sort by
+        <select id="sort">
+          <option value="discount" selected>Biggest discount</option>
+          <option value="saved">Biggest $ saving</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+  </div>
+</section>
+
+<main id="app" aria-live="polite"></main>
+
+<footer>
+  <h2>How the verdicts work</h2>
+  <p>Each deal's verdict comes from its discount against the store's own usual price: <strong>Strong deal</strong> at 40% off or more, <strong>Good deal</strong> at 20–39%, <strong>Routine sale</strong> below 20%. <strong>Lowest ever</strong> is used only when the cited source itself called the price the lowest ever — only one deal here earns it. No price history was collected, so no other low is claimed.</p>
+  <p>Every price was read on 28 November 2026 from a deals source that names the store, and each card cites that source. Prices move fast on Black Friday weekend — always confirm the price at the store before buying.</p>
+  <p class="fine">DealHound is an independent finder built for the make.fun Black Friday bounty. Store names belong to their owners; links go to the stores' own search pages for each product.</p>
+</footer>
+</body>
+</html>
